@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>IT Dashboard</title>
+  <link rel="stylesheet" href="dashboard.css">
+</head>
+<body>
+
+<header class="navbar">
+    <div class="logo">
+        <img src="Stackly-logo-Blue.webp" alt="stackly logo">
+    </div>
+  <div class="user">
+    Welcome, <span id="username">Guest</span>
+  </div>
+</header>
+
+<!-- TRACK PROGRESS -->
+<section class="section">
+  <h2>Track Progress</h2>
+
+  <div class="progress-grid">
+    <div class="progress-box">
+      <h3>Total Tasks</h3>
+      <span class="count" data-target="120">0</span>
+    </div>
+
+    <div class="progress-box">
+      <h3>Completed</h3>
+      <span class="count" data-target="85">0</span>
+    </div>
+
+    <div class="progress-box">
+      <h3>Pending</h3>
+      <span class="count" data-target="35">0</span>
+    </div>
+  </div>
+</section>
+
+<!-- RECENT ACTIVITY -->
+<section class="section">
+  <h2>Recent Activity</h2>
+
+  <div class="box">
+    <ul class="activity-list">
+
+      <li>
+        <img src="https://img.icons8.com/fluency/24/checked.png"/>
+        New project created
+      </li>
+
+      <li>
+        <img src="https://img.icons8.com/fluency/24/user.png"/>
+        User login success
+      </li>
+
+      <li>
+        <img src="https://img.icons8.com/fluency/24/database.png"/>
+        Database backup completed
+      </li>
+
+      <li>
+        <img src="https://img.icons8.com/fluency/24/task.png"/>
+        New task assigned
+      </li>
+
+    </ul>
+  </div>
+</section>
+
+<!-- ACTION REQUIRED -->
+<section class="section">
+  <h2>Action Required</h2>
+  <div class="box alert">
+    <ul>
+      <li>⚠ Update security patch</li>
+      <li>⚠ Approve pending invoice</li>
+      <li>⚠ Fix 3 overdue tasks</li>
+    </ul>
+  </div>
+</section>
+
+<section class="section">
+  <h2>My Projects</h2>
+
+  <div class="project-grid">
+
+    <div class="project-card">
+      <img src="https://img.icons8.com/color/96/code.png" />
+      <h3>Website Redesign</h3>
+      <p>Status: In Progress</p>
+    </div>
+
+    <div class="project-card">
+      <img src="https://img.icons8.com/color/96/cloud.png" />
+      <h3>Cloud Migration</h3>
+      <p>Status: Pending</p>
+    </div>
+
+    <div class="project-card">
+      <img src="https://img.icons8.com/color/96/database.png" />
+      <h3>Database Optimization</h3>
+      <p>Status: Completed</p>
+    </div>
+
+  </div>
+</section>
+
+<div class="bottom-home-btn">
+  <a href="index.html" class="home-btn">⬅ Go Back Home</a>
+</div>
+
+<script src="dashboard.js"></script>
+</body>
+</html>

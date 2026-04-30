@@ -1,0 +1,173 @@
+/* ================= RESET ================= */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, sans-serif;
+}
+
+/* ================= BODY ================= */
+body {
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: linear-gradient(135deg, #4f46e5, #7c3aed, #2563eb);
+  background-size: 300% 300%;
+  animation: gradientBG 10s ease infinite;
+  padding: 20px;
+}
+
+/* Animated Background */
+@keyframes gradientBG {
+  0% {
+    background-position: 0% 50%;
+  }
+  50% {
+    background-position: 100% 50%;
+  }
+  100% {
+    background-position: 0% 50%;
+  }
+}
+
+/* ================= CONTAINER ================= */
+.container {
+  width: 100%;
+  max-width: 450px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+/* ================= SIGNUP BOX ================= */
+.signup-box {
+  width: 100%;
+  background: rgba(255, 255, 255, 0.15);
+  backdrop-filter: blur(14px);
+  padding: 45px 35px;
+  border-radius: 20px;
+  box-shadow: 0 15px 40px rgba(0, 0, 0, 0.25);
+  text-align: center;
+  animation: fadeUp 0.8s ease;
+}
+
+/* Entry Animation */
+@keyframes fadeUp {
+  from {
+    opacity: 0;
+    transform: translateY(40px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* ================= TITLE ================= */
+.signup-box h2 {
+  color: white;
+  font-size: 34px;
+  margin-bottom: 10px;
+  font-weight: bold;
+}
+
+/* ================= MESSAGE ================= */
+#msg {
+  min-height: 22px;
+  margin-bottom: 15px;
+  font-size: 15px;
+  font-weight: bold;
+}
+
+/* ================= INPUTS ================= */
+.signup-box input {
+  width: 100%;
+  padding: 15px 18px;
+  margin: 12px 0;
+  border: none;
+  outline: none;
+  border-radius: 12px;
+  font-size: 16px;
+  background: rgba(255, 255, 255, 0.9);
+  transition: 0.3s ease;
+}
+
+.signup-box input:focus {
+  transform: scale(1.02);
+  box-shadow: 0 0 10px rgba(255, 255, 255, 0.5);
+}
+
+/* ================= BUTTON ================= */
+.signup-box button {
+  width: 100%;
+  padding: 15px;
+  margin-top: 15px;
+  border: none;
+  border-radius: 12px;
+  background: #ff6b00;
+  color: white;
+  font-size: 20px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: 0.3s ease;
+}
+
+.signup-box button:hover {
+  background: #e55d00;
+  transform: translateY(-3px);
+  box-shadow: 0 10px 20px rgba(255, 107, 0, 0.3);
+}
+
+/* ================= LOGIN TEXT ================= */
+.login-text {
+  margin-top: 22px;
+  color: white;
+  font-size: 15px;
+}
+
+.login-text a {
+  color: #ffd700;
+  text-decoration: none;
+  font-weight: bold;
+  transition: 0.3s;
+}
+
+.login-text a:hover {
+  color: white;
+  text-decoration: underline;
+}
+
+/* ================= RESPONSIVE ================= */
+@media (max-width: 768px) {
+  .signup-box {
+    padding: 35px 25px;
+  }
+
+  .signup-box h2 {
+    font-size: 28px;
+  }
+
+  .signup-box input {
+    padding: 14px 16px;
+  }
+
+  .signup-box button {
+    font-size: 18px;
+  }
+}
+
+@media (max-width: 480px) {
+  .signup-box {
+    padding: 30px 20px;
+    border-radius: 16px;
+  }
+
+  .signup-box h2 {
+    font-size: 24px;
+  }
+
+  .login-text {
+    font-size: 14px;
+  }
+}

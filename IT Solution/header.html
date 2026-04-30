@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="index.css">
+</head>
+<body>
+    <header>
+        <nav class="navbar">
+            <h2 class="logo">
+                <a href="index.html">
+                    <img src="Stackly-logo-Blue.webp" alt="Stackly logo">
+                </a>
+            </h2>
+
+            <ul class="link">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="Services.html">Services</a></li>
+                <li><a href="About.html">About</a></li>
+                <li><a href="Contact.html">Contact us</a></li>          
+            </ul>
+
+            <div class="nav-button">
+                <a href="login.html">
+                <button class="btn login-btn">Login</button></a>
+                 
+            </div>
+
+                <div class="sidebar-toggle" onclick="toggleSidebar()">☰</div>
+                
+        </nav>
+
+    </header>
+
+    <div class="sidebar-overlay" id="sidebarOverlay" onclick="toggleSidebar()"></div>
+
+    <div class="sidebar-close" onclick="toggleSidebar()">✕</div>
+
+    <div class="sidebar" id="sidebar">
+        <ul class="sidebar-menu">
+            <li><a href="index.html"> Home</a></li>
+            <li><a href="Services.html"> Services</a></li>
+            <li><a href="About.html"> About</a></li>
+            <li><a href="Contact.html"> Contact</a></li>
+            <li><a href="login.html"> Login</a></li>
+        </ul>
+    </div>
+    <script src="Script.js"></script>
+</body>
+</html>
